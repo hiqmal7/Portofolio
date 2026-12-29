@@ -1,7 +1,6 @@
 export const profile = {
   name: "Hiqmal",
-  role: "Informatics Student",
-  bio: "Learning by building, one project at a time.",
+  bio: "Part developer, part photographer, full-time film fan.",
   links: {
     github: "https://github.com/hiqmal7",
     instagram: "https://www.instagram.com/hiqmalarfsyh/",

@@ -12,7 +12,6 @@ export default function Profile() {
         preload
         className="mb-8 size-28 rounded-lg border border-blue-500 object-cover"
       />
-      <p className="mb-2 text-blue-400">{`// ${profile.role}`}</p>
       <h1 className="mb-4 text-3xl font-bold sm:text-5xl">
         Hi, I&apos;m <span className="text-blue-400">{profile.name}</span>
       </h1>
