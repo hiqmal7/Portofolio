@@ -1,21 +1,13 @@
-import Image from "next/image";
 import { profile } from "@/data/profile";
 
 export default function Profile() {
   return (
-    <section>
-      <Image
-        src="/foto.jpg"
-        alt={`Photo of ${profile.name}`}
-        width={110}
-        height={110}
-        preload
-        className="mb-8 size-28 rounded-lg border border-blue-500 object-cover"
-      />
-      <h1 className="mb-4 text-3xl font-bold sm:text-5xl">
-        Hi, I&apos;m <span className="text-blue-400">{profile.name}</span>
+    <header>
+      <h1 className="text-4xl font-semibold tracking-tight sm:text-6xl">
+        Hi, I&apos;m {profile.name}
+        <span className="text-orange-600">.</span>
       </h1>
-      <p className="mb-9 max-w-xl leading-8 text-slate-400">{profile.bio}</p>
-    </section>
+      <p className="mt-4 mb-8 text-lg text-neutral-600">{profile.bio}</p>
+    </header>
   );
 }
