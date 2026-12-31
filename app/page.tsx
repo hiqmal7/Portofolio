@@ -1,20 +1,18 @@
-import Decorations, {
-  backgroundIcons,
-  cardIcons,
-} from "@/components/Decorations";
+import Footer from "@/components/Footer";
+import Header from "@/components/Header";
+import Interests from "@/components/Interests";
 import Profile from "@/components/Profile";
-import SocialLinks from "@/components/SocialLinks";
 
 export default function Home() {
   return (
-    <main className="relative flex min-h-screen items-center justify-center px-4 py-24">
-      <Decorations icons={backgroundIcons} />
-      <div className="relative w-full max-w-3xl overflow-hidden rounded-2xl border border-neutral-200 bg-white px-8 py-28 sm:px-14">
-        <Decorations icons={cardIcons} />
-        <div className="relative">
+    <main className="flex min-h-screen items-center justify-center p-4">
+      <div className="w-full max-w-3xl rounded-xl border border-line bg-card shadow-xl shadow-stone-900/10">
+        <Header />
+        <div className="grid md:grid-cols-[1fr_15rem]">
           <Profile />
-          <SocialLinks />
+          <Interests />
         </div>
+        <Footer />
       </div>
     </main>
   );

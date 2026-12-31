@@ -1,13 +1,18 @@
+import SocialLinks from "@/components/SocialLinks";
 import { profile } from "@/data/profile";
 
 export default function Profile() {
   return (
-    <header>
-      <h1 className="text-4xl font-semibold tracking-tight sm:text-6xl">
+    <section className="flex flex-col justify-center px-6 py-10 sm:py-14">
+      <h1 className="text-4xl tracking-tight sm:text-[2.6rem]">
         Hi, I&apos;m {profile.name}
-        <span className="text-orange-600">.</span>
+        <span className="text-accent">.</span>
       </h1>
-      <p className="mt-4 mb-8 text-lg text-neutral-600">{profile.bio}</p>
-    </header>
+      <p className="mt-2 font-medium">{profile.bio}</p>
+      <p className="mt-3 mb-6 max-w-sm text-sm leading-relaxed text-muted">
+        {profile.summary}
+      </p>
+      <SocialLinks />
+    </section>
   );
 }
