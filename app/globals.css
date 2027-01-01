@@ -3,14 +3,22 @@
 @theme {
   --font-sans: "Plus Jakarta Sans", sans-serif;
   --font-mono: "JetBrains Mono", monospace;
-  --color-card: #f7f4ec;
-  --color-line: #ddd7ca;
-  --color-muted: #6f6a62;
-  --color-accent: #b5654a;
+  --color-forest: #0d1a17;
+  --color-accent: #95d5b2;
+  --color-muted: #a3b18a;
+  --animate-enter: enter 0.8s ease-out both;
+
+  @keyframes enter {
+    from {
+      opacity: 0;
+      translate: 0 30px;
+      filter: blur(10px);
+    }
+  }
 }
 
 body {
-  background-color: #eae5da;
-  color: #26231f;
+  background-color: var(--color-forest);
+  color: #ffffff;
   font-family: var(--font-sans);
 }

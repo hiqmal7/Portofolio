@@ -1,18 +1,28 @@
-import SocialLinks from "@/components/SocialLinks";
 import { profile } from "@/data/profile";
 
 export default function Profile() {
   return (
-    <section className="flex flex-col justify-center px-6 py-10 sm:py-14">
-      <h1 className="text-4xl tracking-tight sm:text-[2.6rem]">
-        Hi, I&apos;m {profile.name}
-        <span className="text-accent">.</span>
+    <header>
+      <div className="animate-enter mb-9 flex size-28 items-center justify-center rounded-[28px] border-2 border-white/10 bg-white/5 text-accent shadow-2xl">
+        <svg
+          aria-hidden
+          viewBox="0 0 64 48"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="7"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          className="w-16"
+        >
+          <path d="M5 5l22 20L5 45M35 43h24" />
+        </svg>
+      </div>
+      <h1 className="animate-enter text-4xl font-bold [animation-delay:200ms] sm:text-5xl">
+        Hi, I&apos;m <span className="font-mono text-accent">{profile.name}</span>
       </h1>
-      <p className="mt-2 font-medium">{profile.bio}</p>
-      <p className="mt-3 mb-6 max-w-sm text-sm leading-relaxed text-muted">
-        {profile.summary}
+      <p className="animate-enter mt-5 mb-10 max-w-xl text-lg leading-relaxed text-muted [animation-delay:400ms]">
+        {profile.bio}
       </p>
-      <SocialLinks />
-    </section>
+    </header>
   );
 }
